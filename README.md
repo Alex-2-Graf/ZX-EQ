@@ -24,7 +24,14 @@ Spectrolyzer Cartridge for ZX Spectrum
 2. **Мульти-CPLD схема:** Плата разведена с учетом универсального питания и толерантности к логическим уровням. Поддерживаются два типа микросхем ПЛИС в корпусе TQFP-100:
    * **Altera MAX 7000S:** EPM7128STC100 / EPM7160STC100.
   
-Ревизия 1.04 - добавлен сигнал /MREQ, для возможности использования в ZX Evolution
+Ревизия 1.03  
+[схема](Export/ZX-EQ.pdf) | [iBOM](Export/ZX-EQ.html) | [gerber](Gerber/ZX-EQ_Gerber.zip)  
+  
+Ревизия 1.04 - добавлен сигнал /MREQ, для возможности использования в ZX Evolution  
+[схема](Export/ZX-EQ_v1.04.pdf) | [iBOM](Export/ZX-EQ_v1.04.html) | [gerber](Gerber/ZX-EQ_v1.04_Gerber.zip)  
+  
+Ревизия 1.05 - добавлен активный генератор, для шин без тактовой 3,5 МГц  
+[схема](Export/ZX-EQ_v1.05.pdf) | [iBOM](Export/ZX-EQ_v1.05.html) | [gerber](Gerber/ZX-EQ_v1.05_Gerber.zip)  
   
 ---
   
@@ -37,6 +44,8 @@ Spectrolyzer Cartridge for ZX Spectrum
 В зависимости от запаянного чипа и типа ваших LED-столбиков, выберите нужный файл.  
 
 Для EPM7160 рекомендуется [ZX_EQ7160](Firmware/ZX_EQ7160.pof), а для EPM7128 [ZX_EQ7128](Firmware/ZX_EQ7128.pof)
+
+Для EVO рекомендуется EPM7128 [ZX_EQ7128_evo](Firmware/ZX_EQ7128_evo.pof)
   
 ---
   
@@ -61,8 +70,8 @@ Spectrolyzer Cartridge for ZX Spectrum
   
 ## Благодарности (Credits)
 * **[RBSC (Retro-Computers Breeding Society)](https://github.com)** — авторы оригинальной схемы, логики спектроанализатора и концепта картриджа.
-* **[Андрей Карпов (andykarpov)](https://github.com/andykarpov/zx-eq-firmware)** — автор альтернативной прошивки с поддержкой 8-битных шкал и выбора полярности LED.
-* **[AlexZor](https://github.com/Alex-Zor)** - автор прошивки для EPM7128STC100.
+* **[Андрей Карпов (andykarpov)](https://github.com/andykarpov/zx-eq-firmware)** — автор альтернативной прошивки с поддержкой 8-ми и 10-ти битных шкал, а также выбора полярности LED.
+* **[AlexZor](https://github.com/Alex-Zor/zx-eq-firmware)** - автор прошивки для EPM7128STC100 и прошивки для EVO.
   
 ---
   
